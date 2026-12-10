@@ -1,5 +1,7 @@
 # RR Checkup
 
+**Version:** 1.0.0
+
 **A free, read-only PC upgrade report.**  Run it on a Windows laptop or desktop and it writes a plain-text "Upgrade Report" to your Desktop — what you have, and what's actually worth upgrading.
 
 Made by [Renewable Revolt](https://renewablerevolt.org), a veteran-owned nonprofit that refurbishes e-waste PCs instead of landfilling them.  The goal of this tool is the same as the goal of the shop: keep working hardware in service.  Most "slow" computers don't need replacing — they need a $40 drive, a $20 Wi-Fi card, or a fresh battery.  RR Checkup tells you which.
